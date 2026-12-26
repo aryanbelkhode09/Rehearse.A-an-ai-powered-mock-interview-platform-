@@ -1,0 +1,497 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+:root {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --bg-canvas: #eef2f9;
+  --bg-surface: rgba(255, 255, 255, 0.68);
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --brand-primary: #4f46e5;
+  --brand-accent: #06b6d4;
+  --border-glass: rgba(255, 255, 255, 0.65);
+  --spring-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ===========================
+   macOS Liquid Glass Wallpaper
+   =========================== */
+@keyframes macos-drift-a {
+  0%, 100% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6%, 5%, 0) scale(1.08);
+  }
+}
+
+@keyframes macos-drift-b {
+  0%, 100% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-7%, 4%, 0) scale(1.1);
+  }
+}
+
+@keyframes macos-drift-c {
+  0%, 100% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(4%, -6%, 0) scale(1.06);
+  }
+}
+
+@keyframes glass-sheen-glide {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+@keyframes glass-pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes robot-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  18% {
+    transform: rotate(22deg);
+  }
+  36% {
+    transform: rotate(-10deg);
+  }
+  54% {
+    transform: rotate(20deg);
+  }
+  72% {
+    transform: rotate(-6deg);
+  }
+  86% {
+    transform: rotate(10deg);
+  }
+}
+
+@keyframes robot-blink {
+  0%, 92%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.15);
+  }
+}
+
+.robot-wave-arm {
+  transform-box: fill-box;
+  transform-origin: 20% 85%;
+  animation: robot-wave 2.6s ease-in-out infinite;
+}
+
+.robot-eye {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: robot-blink 4.2s ease-in-out infinite;
+}
+
+/* Custom animated Dock icon keyframes */
+@keyframes dock-tile-glow {
+  0%, 100% { opacity: 0.72; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.06); }
+}
+
+@keyframes dock-scan {
+  0%, 100% { transform: translateY(0px); opacity: 0.9; }
+  50% { transform: translateY(15px); opacity: 0.5; }
+}
+
+@keyframes dock-wave-ring {
+  0% { opacity: 0.85; transform: scale(0.92); }
+  50% { opacity: 0.25; transform: scale(1.12); }
+  100% { opacity: 0.85; transform: scale(0.92); }
+}
+
+@keyframes dock-bar-bounce {
+  0%, 100% { transform: scaleY(0.8); }
+  50% { transform: scaleY(1.15); }
+}
+
+@keyframes dock-page-flip {
+  0%, 100% { transform: scaleX(1); opacity: 1; }
+  50% { transform: scaleX(0.84); opacity: 0.9; }
+}
+
+@keyframes dock-sword-left {
+  0%, 100% { transform: rotate(0deg); }
+  30% { transform: rotate(-10deg); }
+  60% { transform: rotate(6deg); }
+}
+
+@keyframes dock-sword-right {
+  0%, 100% { transform: rotate(0deg); }
+  30% { transform: rotate(10deg); }
+  60% { transform: rotate(-6deg); }
+}
+
+@keyframes dock-sparkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.75); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes dock-briefcase-bob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-2.2px); }
+}
+
+@keyframes dock-pin-bounce {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-3.2px); }
+}
+
+@keyframes angry-shake {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  15% { transform: translate3d(-6px, 0, 0) rotate(-2deg); }
+  30% { transform: translate3d(6px, 0, 0) rotate(2deg); }
+  45% { transform: translate3d(-5px, 0, 0) rotate(-1.5deg); }
+  60% { transform: translate3d(5px, 0, 0) rotate(1.5deg); }
+  75% { transform: translate3d(-3px, 0, 0) rotate(-0.8deg); }
+  90% { transform: translate3d(3px, 0, 0) rotate(0.8deg); }
+}
+
+.angry-shake {
+  animation: angry-shake 0.55s ease-in-out both;
+}
+
+.dock-tile-1 { transform-box: fill-box; transform-origin: center; animation: dock-tile-glow 2.4s ease-in-out infinite; }
+.dock-tile-2 { transform-box: fill-box; transform-origin: center; animation: dock-tile-glow 2.4s ease-in-out 0.6s infinite; }
+.dock-tile-3 { transform-box: fill-box; transform-origin: center; animation: dock-tile-glow 2.4s ease-in-out 1.2s infinite; }
+.dock-tile-4 { transform-box: fill-box; transform-origin: center; animation: dock-tile-glow 2.4s ease-in-out 1.8s infinite; }
+
+.dock-scan-line { animation: dock-scan 2.6s ease-in-out infinite; }
+
+.dock-wave { transform-box: fill-box; transform-origin: center; animation: dock-wave-ring 2s ease-in-out infinite; }
+.dock-wave-delay { transform-box: fill-box; transform-origin: center; animation: dock-wave-ring 2s ease-in-out 0.55s infinite; }
+
+.dock-bar-1 { transform-box: fill-box; transform-origin: bottom; animation: dock-bar-bounce 2s ease-in-out infinite; }
+.dock-bar-2 { transform-box: fill-box; transform-origin: bottom; animation: dock-bar-bounce 2s ease-in-out 0.4s infinite; }
+.dock-bar-3 { transform-box: fill-box; transform-origin: bottom; animation: dock-bar-bounce 2s ease-in-out 0.8s infinite; }
+
+.dock-page { transform-box: fill-box; transform-origin: left center; animation: dock-page-flip 2.8s ease-in-out infinite; }
+
+.dock-sword-l { transform-box: fill-box; transform-origin: bottom left; animation: dock-sword-left 2.6s ease-in-out infinite; }
+.dock-sword-r { transform-box: fill-box; transform-origin: bottom right; animation: dock-sword-right 2.6s ease-in-out infinite; }
+.dock-spark { transform-box: fill-box; transform-origin: center; animation: dock-sparkle 1.8s ease-in-out infinite; }
+
+.dock-briefcase { animation: dock-briefcase-bob 2.6s ease-in-out infinite; }
+.dock-pin { animation: dock-pin-bounce 2s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  .robot-wave-arm,
+  .robot-eye,
+  .dock-tile-1, .dock-tile-2, .dock-tile-3, .dock-tile-4,
+  .dock-scan-line,
+  .dock-wave, .dock-wave-delay,
+  .dock-bar-1, .dock-bar-2, .dock-bar-3,
+  .dock-page,
+  .dock-sword-l, .dock-sword-r, .dock-spark,
+  .dock-briefcase,
+  .dock-pin {
+    animation: none !important;
+  }
+}
+
+.macos-wallpaper {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 10%, #dbeafe 0%, transparent 65%),
+    radial-gradient(ellipse 70% 60% at 85% 20%, #e0e7ff 0%, transparent 60%),
+    radial-gradient(ellipse 75% 65% at 65% 88%, #cffafe 0%, transparent 62%),
+    linear-gradient(145deg, #f3f6fc 0%, #e8eef8 45%, #edf4f8 100%);
+}
+
+.macos-orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(72px);
+  opacity: 0.72;
+  will-change: transform;
+}
+
+.macos-orb-1 {
+  width: 44vw;
+  height: 44vw;
+  top: -14vw;
+  left: -8vw;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.34), rgba(147, 197, 253, 0.14) 60%, transparent);
+  animation: macos-drift-a 18s ease-in-out infinite;
+}
+
+.macos-orb-2 {
+  width: 40vw;
+  height: 40vw;
+  top: 8vh;
+  right: -10vw;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.30), rgba(129, 140, 248, 0.16) 60%, transparent);
+  animation: macos-drift-b 22s ease-in-out infinite;
+}
+
+.macos-orb-3 {
+  width: 46vw;
+  height: 46vw;
+  bottom: -16vw;
+  left: 24vw;
+  background: radial-gradient(circle, rgba(167, 139, 250, 0.24), rgba(103, 232, 249, 0.18) 60%, transparent);
+  animation: macos-drift-c 25s ease-in-out infinite;
+}
+
+/* Dark twilight wallpaper for Landing & Auth */
+.macos-wallpaper-dark {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 80% 60% at 18% 12%, rgba(79, 70, 229, 0.34) 0%, transparent 65%),
+    radial-gradient(ellipse 70% 60% at 85% 18%, rgba(6, 182, 212, 0.26) 0%, transparent 62%),
+    radial-gradient(ellipse 75% 65% at 55% 92%, rgba(124, 58, 237, 0.22) 0%, transparent 64%),
+    linear-gradient(155deg, #070b14 0%, #0d1426 50%, #091322 100%);
+}
+
+/* ===========================
+   Liquid Glass Surface System
+   =========================== */
+.liquid-glass {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(255, 255, 255, 0.48) 100%
+  );
+  backdrop-filter: blur(26px) saturate(180%);
+  -webkit-backdrop-filter: blur(26px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.68);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(148, 163, 184, 0.14),
+    0 12px 34px -14px rgba(15, 23, 42, 0.16),
+    0 2px 6px -1px rgba(15, 23, 42, 0.05);
+}
+
+.liquid-glass-strong {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(255, 255, 255, 0.64) 100%
+  );
+  backdrop-filter: blur(34px) saturate(195%);
+  -webkit-backdrop-filter: blur(34px) saturate(195%);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 rgba(148, 163, 184, 0.16),
+    0 18px 46px -16px rgba(15, 23, 42, 0.2),
+    0 4px 12px -2px rgba(15, 23, 42, 0.06);
+}
+
+.liquid-glass-dark {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.11) 0%,
+    rgba(255, 255, 255, 0.04) 100%
+  );
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.05),
+    0 20px 50px -20px rgba(0, 0, 0, 0.55);
+}
+
+.liquid-dock {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.72) 0%,
+    rgba(255, 255, 255, 0.50) 100%
+  );
+  backdrop-filter: blur(28px) saturate(190%);
+  -webkit-backdrop-filter: blur(28px) saturate(190%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.92),
+    inset 0 -1px 0 rgba(15, 23, 42, 0.08),
+    0 16px 40px -12px rgba(15, 23, 42, 0.24),
+    0 2px 8px rgba(15, 23, 42, 0.08);
+  isolation: isolate;
+}
+
+.liquid-pop {
+  animation: glass-pop-in 0.34s var(--spring-ease) both;
+}
+
+/* Specular glide sheen on hover */
+.liquid-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.liquid-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.42) 50%,
+    transparent 100%
+  );
+  transform: translateX(-140%) skewX(-18deg);
+  pointer-events: none;
+}
+
+.liquid-sheen:hover::after {
+  animation: glass-sheen-glide 0.85s var(--spring-ease);
+}
+
+/* Cursor-tracking Liquid Glass spotlight (Feature Grid) */
+.spotlight-surface {
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  background: radial-gradient(
+    340px circle at var(--mx, -999px) var(--my, -999px),
+    rgba(255, 255, 255, 0.14),
+    var(--glow-tint, rgba(99, 102, 241, 0.18)) 38%,
+    transparent 72%
+  );
+}
+
+.spotlight-card:hover .spotlight-surface {
+  opacity: 1;
+}
+
+.spotlight-border {
+  opacity: 0;
+  padding: 1.5px;
+  transition: opacity 0.3s ease;
+  background: radial-gradient(
+    260px circle at var(--mx, -999px) var(--my, -999px),
+    rgba(255, 255, 255, 0.85),
+    var(--glow-border, rgba(165, 180, 252, 0.7)) 42%,
+    transparent 72%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+}
+
+.spotlight-grid:hover .spotlight-border {
+  opacity: 1;
+}
+
+/* Apple-like spring lift */
+.spring-press {
+  transition:
+    transform 0.28s var(--spring-ease),
+    box-shadow 0.28s var(--spring-ease),
+    background-color 0.25s ease;
+}
+
+.spring-press:hover {
+  transform: translateY(-2px);
+}
+
+.spring-press:active {
+  transform: translateY(0) scale(0.97);
+}
+
+/* Dock icon smooth magnification — triggered by stationary .dock-item wrapper to prevent hover jitter */
+.dock-item {
+  position: relative;
+}
+
+.dock-icon {
+  transform-origin: bottom center;
+  backface-visibility: hidden;
+  will-change: transform;
+  transform: translate3d(0, 0, 0) scale(1);
+  transition:
+    transform 0.22s var(--spring-ease),
+    box-shadow 0.22s var(--spring-ease);
+}
+
+.dock-item:hover .dock-icon,
+.dock-item:focus-visible .dock-icon {
+  transform: translate3d(0, -6px, 0) scale(1.16);
+}
+
+.dock-item:active .dock-icon {
+  transform: translate3d(0, -2px, 0) scale(1.06);
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .macos-orb-1,
+  .macos-orb-2,
+  .macos-orb-3,
+  .liquid-pop,
+  .liquid-sheen:hover::after {
+    animation: none !important;
+  }
+  .spring-press,
+  .dock-icon {
+    transition: none !important;
+  }
+}
+
+/* Custom translucent scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 116, 139, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(71, 85, 105, 0.45);
+}

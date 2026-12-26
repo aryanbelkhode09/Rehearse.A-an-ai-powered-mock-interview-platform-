@@ -1,0 +1,70 @@
+{
+  "model_name": "gradient_boosting",
+  "algorithm": "scikit-learn Gradient Boosting",
+  "total_samples": 1170,
+  "train_samples": 930,
+  "test_samples": 240,
+  "feature_count": 13,
+  "features": [
+    "rubric_coverage",
+    "tfidf_similarity",
+    "word_count",
+    "sentence_count",
+    "avg_sentence_len",
+    "filler_count",
+    "filler_ratio",
+    "star_signals",
+    "quant_metrics",
+    "skill_hits",
+    "is_technical",
+    "is_hr",
+    "is_behavioral"
+  ],
+  "split_strategy": "GroupShuffleSplit 80/20 by question_id (zero leakage)",
+  "data_note": "Calibrated on rubric-grounded answers generated from your 39 questions & 149 rubrics; retrain anytime as real student answers accumulate.",
+  "model_comparison_overall": {
+    "ridge": {
+      "mae": 4.52,
+      "rmse": 5.771,
+      "r2": 0.963
+    },
+    "random_forest": {
+      "mae": 3.613,
+      "rmse": 5.662,
+      "r2": 0.9644
+    },
+    "gradient_boosting": {
+      "mae": 3.454,
+      "rmse": 4.964,
+      "r2": 0.9726
+    }
+  },
+  "axis_metrics": {
+    "accuracy": {
+      "mae": 3.43,
+      "rmse": 5.192,
+      "r2": 0.9723
+    },
+    "clarity": {
+      "mae": 4.112,
+      "rmse": 5.909,
+      "r2": 0.9577
+    },
+    "relevance": {
+      "mae": 3.269,
+      "rmse": 4.937,
+      "r2": 0.9748
+    },
+    "communication": {
+      "mae": 3.657,
+      "rmse": 4.546,
+      "r2": 0.9743
+    },
+    "overall": {
+      "mae": 3.454,
+      "rmse": 4.964,
+      "r2": 0.9726
+    }
+  },
+  "trained_at": "2026-12-22T07:22:00.139992+00:00"
+}

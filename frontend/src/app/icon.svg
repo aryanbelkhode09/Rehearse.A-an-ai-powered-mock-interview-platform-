@@ -1,0 +1,16 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gtA" x1="8" y1="10" x2="34" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="gtB" x1="16" y1="10" x2="40" y2="38" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F43F5E" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#A855F7" stop-opacity="0.88"/>
+    </linearGradient>
+  </defs>
+  <rect width="48" height="48" rx="13" fill="#0F172A"/>
+  <rect x="0.75" y="0.75" width="46.5" height="46.5" rx="12.25" stroke="white" stroke-opacity="0.24" stroke-width="1.5"/>
+  <rect x="11" y="13" width="16" height="22" rx="8" transform="rotate(-12 11 13)" fill="url(#gtA)"/>
+  <rect x="21" y="13" width="16" height="22" rx="8" transform="rotate(12 37 13)" fill="url(#gtB)" style="mix-blend-mode:screen"/>
+</svg>

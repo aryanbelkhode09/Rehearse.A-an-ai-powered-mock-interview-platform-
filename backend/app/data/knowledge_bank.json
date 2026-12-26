@@ -1,0 +1,496 @@
+{
+  "meta": {
+    "source": "rehearsea_complete.sql",
+    "license": "CC0-1.0",
+    "description": "Complete Rehearse.A! RAG Knowledge Bank: 49 canonical skills, 110 aliases, 39 questions, 149 rubrics, 42 hints, 5 coding problems + 10 test cases."
+  },
+  "skills": [
+    {"id": 1, "name": "Python", "category": "language"},
+    {"id": 2, "name": "JavaScript", "category": "language"},
+    {"id": 3, "name": "TypeScript", "category": "language"},
+    {"id": 4, "name": "Java", "category": "language"},
+    {"id": 5, "name": "C++", "category": "language"},
+    {"id": 6, "name": "C#", "category": "language"},
+    {"id": 7, "name": "C", "category": "language"},
+    {"id": 8, "name": "Go", "category": "language"},
+    {"id": 9, "name": "SQL", "category": "database"},
+    {"id": 10, "name": "PostgreSQL", "category": "database"},
+    {"id": 11, "name": "MySQL", "category": "database"},
+    {"id": 12, "name": "MongoDB", "category": "database"},
+    {"id": 13, "name": "Redis", "category": "database"},
+    {"id": 14, "name": "DBMS", "category": "cs-fundamentals"},
+    {"id": 15, "name": "React", "category": "framework"},
+    {"id": 16, "name": "Node.js", "category": "framework"},
+    {"id": 17, "name": "Express", "category": "framework"},
+    {"id": 18, "name": "FastAPI", "category": "framework"},
+    {"id": 19, "name": "Flask", "category": "framework"},
+    {"id": 20, "name": "Django", "category": "framework"},
+    {"id": 21, "name": "Spring Boot", "category": "framework"},
+    {"id": 22, "name": "HTML", "category": "frontend"},
+    {"id": 23, "name": "CSS", "category": "frontend"},
+    {"id": 24, "name": "REST APIs", "category": "backend"},
+    {"id": 25, "name": "Git", "category": "tooling"},
+    {"id": 26, "name": "Docker", "category": "devops"},
+    {"id": 27, "name": "Kubernetes", "category": "devops"},
+    {"id": 28, "name": "AWS", "category": "cloud"},
+    {"id": 29, "name": "CI/CD", "category": "devops"},
+    {"id": 30, "name": "Linux", "category": "tooling"},
+    {"id": 31, "name": "Unit Testing", "category": "engineering"},
+    {"id": 32, "name": "Data Structures", "category": "cs-fundamentals"},
+    {"id": 33, "name": "Object-Oriented Programming", "category": "cs-fundamentals"},
+    {"id": 34, "name": "Operating Systems", "category": "cs-fundamentals"},
+    {"id": 35, "name": "Computer Networks", "category": "cs-fundamentals"},
+    {"id": 36, "name": "System Design", "category": "architecture"},
+    {"id": 37, "name": "Machine Learning", "category": "data-ai"},
+    {"id": 38, "name": "Deep Learning", "category": "data-ai"},
+    {"id": 39, "name": "NLP", "category": "data-ai"},
+    {"id": 40, "name": "Pandas", "category": "data-ai"},
+    {"id": 41, "name": "NumPy", "category": "data-ai"},
+    {"id": 42, "name": "Scikit-Learn", "category": "data-ai"},
+    {"id": 43, "name": "TensorFlow", "category": "data-ai"},
+    {"id": 44, "name": "PyTorch", "category": "data-ai"},
+    {"id": 45, "name": "Agile", "category": "process"},
+    {"id": 46, "name": "Communication", "category": "soft-skill"},
+    {"id": 47, "name": "Teamwork", "category": "soft-skill"},
+    {"id": 48, "name": "Leadership", "category": "soft-skill"},
+    {"id": 49, "name": "Problem Solving", "category": "soft-skill"}
+  ],
+  "skill_aliases": [
+    {"skill_id": 1, "alias": "py"}, {"skill_id": 1, "alias": "python3"}, {"skill_id": 1, "alias": "python 3"},
+    {"skill_id": 2, "alias": "js"}, {"skill_id": 2, "alias": "ecmascript"}, {"skill_id": 2, "alias": "es6"}, {"skill_id": 2, "alias": "es2015"}, {"skill_id": 2, "alias": "vanilla js"},
+    {"skill_id": 3, "alias": "ts"},
+    {"skill_id": 4, "alias": "core java"}, {"skill_id": 4, "alias": "java se"},
+    {"skill_id": 5, "alias": "cpp"}, {"skill_id": 5, "alias": "c plus plus"},
+    {"skill_id": 6, "alias": "csharp"}, {"skill_id": 6, "alias": "c sharp"},
+    {"skill_id": 7, "alias": "c programming"}, {"skill_id": 7, "alias": "c language"}, {"skill_id": 7, "alias": "ansi c"},
+    {"skill_id": 8, "alias": "golang"},
+    {"skill_id": 9, "alias": "structured query language"}, {"skill_id": 9, "alias": "t-sql"}, {"skill_id": 9, "alias": "pl/sql"},
+    {"skill_id": 10, "alias": "postgres"}, {"skill_id": 10, "alias": "psql"}, {"skill_id": 10, "alias": "pgsql"},
+    {"skill_id": 11, "alias": "my sql"},
+    {"skill_id": 12, "alias": "mongo"}, {"skill_id": 12, "alias": "mongo db"},
+    {"skill_id": 14, "alias": "database management systems"}, {"skill_id": 14, "alias": "database management system"}, {"skill_id": 14, "alias": "rdbms"},
+    {"skill_id": 15, "alias": "reactjs"}, {"skill_id": 15, "alias": "react.js"}, {"skill_id": 15, "alias": "react js"},
+    {"skill_id": 16, "alias": "node"}, {"skill_id": 16, "alias": "nodejs"}, {"skill_id": 16, "alias": "node js"},
+    {"skill_id": 17, "alias": "expressjs"}, {"skill_id": 17, "alias": "express.js"},
+    {"skill_id": 18, "alias": "fast api"},
+    {"skill_id": 21, "alias": "springboot"}, {"skill_id": 21, "alias": "spring"},
+    {"skill_id": 22, "alias": "html5"}, {"skill_id": 23, "alias": "css3"},
+    {"skill_id": 24, "alias": "rest"}, {"skill_id": 24, "alias": "rest api"}, {"skill_id": 24, "alias": "restful"}, {"skill_id": 24, "alias": "restful api"}, {"skill_id": 24, "alias": "restful apis"},
+    {"skill_id": 25, "alias": "github"}, {"skill_id": 25, "alias": "gitlab"}, {"skill_id": 25, "alias": "version control"},
+    {"skill_id": 26, "alias": "containerization"}, {"skill_id": 26, "alias": "dockerfile"}, {"skill_id": 26, "alias": "containers"},
+    {"skill_id": 27, "alias": "k8s"},
+    {"skill_id": 28, "alias": "amazon web services"}, {"skill_id": 28, "alias": "ec2"}, {"skill_id": 28, "alias": "s3"},
+    {"skill_id": 29, "alias": "ci cd"}, {"skill_id": 29, "alias": "cicd"}, {"skill_id": 29, "alias": "continuous integration"}, {"skill_id": 29, "alias": "github actions"}, {"skill_id": 29, "alias": "jenkins"},
+    {"skill_id": 30, "alias": "unix"}, {"skill_id": 30, "alias": "bash"}, {"skill_id": 30, "alias": "shell scripting"},
+    {"skill_id": 31, "alias": "unit tests"}, {"skill_id": 31, "alias": "pytest"}, {"skill_id": 31, "alias": "junit"}, {"skill_id": 31, "alias": "jest"}, {"skill_id": 31, "alias": "test-driven development"}, {"skill_id": 31, "alias": "tdd"},
+    {"skill_id": 32, "alias": "dsa"}, {"skill_id": 32, "alias": "data structures and algorithms"}, {"skill_id": 32, "alias": "algorithms"}, {"skill_id": 32, "alias": "data structure"},
+    {"skill_id": 33, "alias": "oop"}, {"skill_id": 33, "alias": "oops"}, {"skill_id": 33, "alias": "object oriented programming"}, {"skill_id": 33, "alias": "object-oriented"},
+    {"skill_id": 34, "alias": "operating system"}, {"skill_id": 34, "alias": "os fundamentals"},
+    {"skill_id": 35, "alias": "networking"}, {"skill_id": 35, "alias": "computer networking"}, {"skill_id": 35, "alias": "tcp/ip"},
+    {"skill_id": 36, "alias": "software architecture"}, {"skill_id": 36, "alias": "scalable systems"}, {"skill_id": 36, "alias": "distributed systems"},
+    {"skill_id": 37, "alias": "ml"},
+    {"skill_id": 38, "alias": "neural networks"}, {"skill_id": 38, "alias": "dl"},
+    {"skill_id": 39, "alias": "natural language processing"},
+    {"skill_id": 42, "alias": "sklearn"}, {"skill_id": 42, "alias": "scikit learn"},
+    {"skill_id": 43, "alias": "tf"},
+    {"skill_id": 44, "alias": "torch"},
+    {"skill_id": 45, "alias": "scrum"}, {"skill_id": 45, "alias": "kanban"},
+    {"skill_id": 46, "alias": "communication skills"}, {"skill_id": 46, "alias": "verbal communication"}, {"skill_id": 46, "alias": "written communication"},
+    {"skill_id": 47, "alias": "collaboration"}, {"skill_id": 47, "alias": "team player"}, {"skill_id": 47, "alias": "team work"},
+    {"skill_id": 48, "alias": "team lead"}, {"skill_id": 48, "alias": "led a team"},
+    {"skill_id": 49, "alias": "problem-solving"}, {"skill_id": 49, "alias": "analytical skills"}, {"skill_id": 49, "alias": "analytical thinking"}
+  ],
+  "questions": [
+    {"id": 1, "code": "B001", "interview_type": "behavioral", "difficulty": "beginner", "category": "Teamwork", "skill_id": null, "question_text": "Tell me about a time you worked in a team to finish a project.",
+      "rubrics": [
+        {"text": "Sets the situation and the team goal", "weight": 1, "keywords": []},
+        {"text": "Explains your specific role", "weight": 1, "keywords": []},
+        {"text": "Describes how the team communicated and collaborated", "weight": 1, "keywords": []},
+        {"text": "States the outcome", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Pick one real project.", "Use Situation, Task, Action, Result.", "Say what YOU did, not only what the team did."]
+    },
+    {"id": 2, "code": "B002", "interview_type": "behavioral", "difficulty": "beginner", "category": "Adaptability", "skill_id": null, "question_text": "Describe a time you had to learn a new skill quickly.",
+      "rubrics": [
+        {"text": "Explains why the skill was needed", "weight": 1, "keywords": []},
+        {"text": "Describes how you learned it", "weight": 1, "keywords": []},
+        {"text": "Shows how you applied it", "weight": 1, "keywords": []},
+        {"text": "Reflects on what you learned", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Choose a skill you learned for a project or exam.", "Mention the resources and time you used.", "End with the result."]
+    },
+    {"id": 3, "code": "B003", "interview_type": "behavioral", "difficulty": "intermediate", "category": "Conflict resolution", "skill_id": null, "question_text": "Tell me about a time you had a conflict with a teammate. How did you resolve it?",
+      "rubrics": [
+        {"text": "Describes the disagreement neutrally", "weight": 1, "keywords": []},
+        {"text": "Shows you listened to the other view", "weight": 1, "keywords": []},
+        {"text": "Explains the action taken to resolve it", "weight": 1, "keywords": []},
+        {"text": "Gives the outcome and what you learned", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Keep the story professional.", "Focus on how you found common ground.", "Close with what you would repeat."]
+    },
+    {"id": 4, "code": "B004", "interview_type": "behavioral", "difficulty": "intermediate", "category": "Resilience", "skill_id": null, "question_text": "Describe a time you failed. What did you learn?",
+      "rubrics": [
+        {"text": "Chooses a genuine failure and owns it", "weight": 1, "keywords": []},
+        {"text": "Explains the impact", "weight": 1, "keywords": []},
+        {"text": "Describes the corrective action", "weight": 1, "keywords": []},
+        {"text": "Names a concrete lesson applied later", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Pick a real failure, not a disguised strength.", "Own it without blaming others.", "End with how you behave differently now."]
+    },
+    {"id": 5, "code": "B005", "interview_type": "behavioral", "difficulty": "intermediate", "category": "Initiative", "skill_id": null, "question_text": "Tell me about a time you took initiative without being asked.",
+      "rubrics": [
+        {"text": "Identifies a problem or opportunity", "weight": 1, "keywords": []},
+        {"text": "Explains the action you took on your own", "weight": 1, "keywords": []},
+        {"text": "Shows the impact or result", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Think of something you noticed that nobody owned.", "Explain why you acted.", "Quantify the result if you can."]
+    },
+    {"id": 6, "code": "B006", "interview_type": "behavioral", "difficulty": "advanced", "category": "Decision making", "skill_id": null, "question_text": "Describe a time you had to make an important decision with incomplete information.",
+      "rubrics": [
+        {"text": "Explains the context and what was unknown", "weight": 1, "keywords": []},
+        {"text": "Shows how you gathered what you could and weighed risks", "weight": 1, "keywords": []},
+        {"text": "States the decision and reasoning", "weight": 1, "keywords": []},
+        {"text": "Reflects on the result", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Show your thinking process.", "Mention the trade-offs.", "Say whether you would decide the same way again."]
+    },
+    {"id": 7, "code": "B007", "interview_type": "behavioral", "difficulty": "advanced", "category": "Leadership", "skill_id": null, "question_text": "Tell me about a time you led others without formal authority.",
+      "rubrics": [
+        {"text": "Sets the situation where you had no formal authority", "weight": 1, "keywords": []},
+        {"text": "Shows how you motivated or influenced people", "weight": 1, "keywords": []},
+        {"text": "Describes how you handled resistance", "weight": 1, "keywords": []},
+        {"text": "Gives the outcome", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Leadership can be a college project or club.", "Focus on influence, not title.", "Describe one obstacle and how you handled it."]
+    },
+    {"id": 8, "code": "B008", "interview_type": "behavioral", "difficulty": "beginner", "category": "Feedback", "skill_id": null, "question_text": "Describe a time you received critical feedback.",
+      "rubrics": [
+        {"text": "Describes the feedback honestly", "weight": 1, "keywords": []},
+        {"text": "Shows an open, non-defensive reaction", "weight": 1, "keywords": []},
+        {"text": "Explains what you changed", "weight": 1, "keywords": []},
+        {"text": "Shows improvement afterwards", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Pick feedback that actually helped.", "Show you listened first.", "End with the improvement."]
+    },
+    {"id": 9, "code": "T001", "interview_type": "technical", "difficulty": "beginner", "category": "Python basics", "skill_id": 1, "question_text": "What is the difference between a list and a tuple in Python?",
+      "rubrics": [
+        {"text": "Lists are mutable while tuples are immutable", "weight": 1, "keywords": ["mutable", "immutable"]},
+        {"text": "Tuples are hashable when their items are, so they can be dictionary keys", "weight": 1, "keywords": ["hashable", "dictionary key", "dict"]},
+        {"text": "Tuples use slightly less memory and are marginally faster to create", "weight": 1, "keywords": ["memory", "faster"]},
+        {"text": "Use lists for collections that change and tuples for fixed records", "weight": 1, "keywords": ["fixed", "change"]}
+      ],
+      "hints": ["Think about whether the object can be changed after it is created.", "One of them is mutable and the other is not - which one?", "Lists are mutable, tuples are immutable, and that is why tuples can be dictionary keys."]
+    },
+    {"id": 10, "code": "T002", "interview_type": "technical", "difficulty": "intermediate", "category": "Python internals", "skill_id": 1, "question_text": "How does memory management work in Python, including reference counting and garbage collection?",
+      "rubrics": [
+        {"text": "Every object keeps a reference count and is freed when it reaches zero", "weight": 1, "keywords": ["reference count", "zero", "freed"]},
+        {"text": "A cyclic garbage collector finds reference cycles that counting cannot free", "weight": 1, "keywords": ["cycle", "cyclic", "garbage collector"]},
+        {"text": "Generational collection groups objects by age to reduce work", "weight": 1, "keywords": ["generational", "age"]},
+        {"text": "The gc module and weak references let you inspect or avoid cycles", "weight": 1, "keywords": ["gc", "weak reference", "weakref"]}
+      ],
+      "hints": []
+    },
+    {"id": 11, "code": "T003", "interview_type": "technical", "difficulty": "advanced", "category": "Concurrency", "skill_id": 1, "question_text": "What is the Global Interpreter Lock and how does it affect multithreaded Python programs?",
+      "rubrics": [
+        {"text": "The GIL lets only one thread execute Python bytecode at a time", "weight": 1, "keywords": ["one thread", "bytecode", "gil"]},
+        {"text": "CPU-bound threads gain no parallel speedup because of the GIL", "weight": 1, "keywords": ["cpu-bound", "parallel"]},
+        {"text": "I/O-bound programs still benefit from threads because the GIL is released while waiting", "weight": 1, "keywords": ["i/o-bound", "released", "waiting"]},
+        {"text": "Use multiprocessing or native extensions for CPU-bound parallelism", "weight": 1, "keywords": ["multiprocessing", "extensions"]}
+      ],
+      "hints": []
+    },
+    {"id": 12, "code": "T004", "interview_type": "technical", "difficulty": "beginner", "category": "JavaScript basics", "skill_id": 2, "question_text": "What is the difference between var, let and const in JavaScript?",
+      "rubrics": [
+        {"text": "var is function scoped while let and const are block scoped", "weight": 1, "keywords": ["function scoped", "block scoped"]},
+        {"text": "var declarations are hoisted and initialised as undefined", "weight": 1, "keywords": ["hoisted", "undefined"]},
+        {"text": "const prevents reassignment of the binding but not mutation of objects", "weight": 1, "keywords": ["reassignment", "mutation"]},
+        {"text": "let and const have a temporal dead zone before declaration", "weight": 1, "keywords": ["temporal dead zone", "tdz"]}
+      ],
+      "hints": ["Think about scope and about whether a value can be reassigned.", "var is function scoped; let and const are block scoped.", "Remember hoisting, the temporal dead zone, and that const does not make objects immutable."]
+    },
+    {"id": 13, "code": "T005", "interview_type": "technical", "difficulty": "intermediate", "category": "JavaScript functions", "skill_id": 2, "question_text": "What is a closure in JavaScript? Give an example of where you would use one.",
+      "rubrics": [
+        {"text": "A closure is a function that remembers variables from its outer scope", "weight": 1, "keywords": ["outer scope", "remembers", "lexical"]},
+        {"text": "The inner function keeps access even after the outer function has returned", "weight": 1, "keywords": ["returned", "inner function"]},
+        {"text": "Closures enable private state and function factories", "weight": 1, "keywords": ["private state", "factory"]},
+        {"text": "Common uses are callbacks, event handlers and the module pattern", "weight": 1, "keywords": ["callback", "event handler", "module"]}
+      ],
+      "hints": []
+    },
+    {"id": 14, "code": "T006", "interview_type": "technical", "difficulty": "advanced", "category": "JavaScript runtime", "skill_id": 2, "question_text": "Explain the JavaScript event loop, microtasks and macrotasks.",
+      "rubrics": [
+        {"text": "JavaScript runs on a single thread with a call stack", "weight": 1, "keywords": ["single thread", "call stack"]},
+        {"text": "The event loop moves callbacks from queues onto the stack when it is empty", "weight": 1, "keywords": ["event loop", "queue", "empty"]},
+        {"text": "Microtasks such as promise callbacks run before the next macrotask", "weight": 1, "keywords": ["microtask", "promise"]},
+        {"text": "Macrotasks include setTimeout and I/O callbacks", "weight": 1, "keywords": ["macrotask", "settimeout"]}
+      ],
+      "hints": []
+    },
+    {"id": 15, "code": "T007", "interview_type": "technical", "difficulty": "beginner", "category": "SQL joins", "skill_id": 9, "question_text": "What is the difference between an INNER JOIN and a LEFT JOIN?",
+      "rubrics": [
+        {"text": "INNER JOIN returns only rows with matches in both tables", "weight": 1, "keywords": ["both tables", "matches", "inner join"]},
+        {"text": "LEFT JOIN returns all rows from the left table plus matches from the right", "weight": 1, "keywords": ["all rows", "left table", "left join"]},
+        {"text": "Unmatched right-side columns are NULL in a LEFT JOIN", "weight": 1, "keywords": ["null", "unmatched"]},
+        {"text": "Choose LEFT JOIN when you must keep rows that have no match", "weight": 1, "keywords": ["keep rows", "no match"]}
+      ],
+      "hints": ["Imagine two tables where some rows have no partner row.", "One join keeps unmatched rows from the left table.", "LEFT JOIN keeps every left row and fills unmatched right columns with NULL."]
+    },
+    {"id": 16, "code": "T008", "interview_type": "technical", "difficulty": "intermediate", "category": "SQL performance", "skill_id": 9, "question_text": "What is a database index and when can an index hurt performance?",
+      "rubrics": [
+        {"text": "An index is a data structure such as a B-tree that speeds up lookups", "weight": 1, "keywords": ["b-tree", "lookup", "faster"]},
+        {"text": "Indexes make reads faster but slow down inserts, updates and deletes", "weight": 1, "keywords": ["insert", "update", "delete", "write"]},
+        {"text": "Indexes consume additional storage", "weight": 1, "keywords": ["storage", "disk", "memory"]},
+        {"text": "Low-selectivity columns or small tables gain little from an index", "weight": 1, "keywords": ["selectivity", "small table"]}
+      ],
+      "hints": []
+    },
+    {"id": 17, "code": "T009", "interview_type": "technical", "difficulty": "advanced", "category": "Transactions", "skill_id": 10, "question_text": "Explain transaction isolation levels and the anomalies they prevent.",
+      "rubrics": [
+        {"text": "Read committed prevents dirty reads", "weight": 1, "keywords": ["read committed", "dirty read"]},
+        {"text": "Repeatable read prevents non-repeatable reads", "weight": 1, "keywords": ["repeatable read", "non-repeatable"]},
+        {"text": "Serializable prevents phantom reads and write skew", "weight": 1, "keywords": ["serializable", "phantom", "write skew"]},
+        {"text": "Higher isolation costs concurrency and may cause serialization failures that need retries", "weight": 1, "keywords": ["concurrency", "retry", "retries"]}
+      ],
+      "hints": []
+    },
+    {"id": 18, "code": "T010", "interview_type": "technical", "difficulty": "beginner", "category": "Data structures", "skill_id": 32, "question_text": "What is the difference between an array and a linked list?",
+      "rubrics": [
+        {"text": "Arrays store elements contiguously and allow constant time indexing", "weight": 1, "keywords": ["contiguous", "o(1)", "indexing"]},
+        {"text": "Linked lists store nodes with pointers and allow cheap insertion and deletion", "weight": 1, "keywords": ["pointer", "node", "insertion"]},
+        {"text": "Arrays have costly insertion in the middle while linked lists have slow random access", "weight": 1, "keywords": ["o(n)", "random access", "middle"]},
+        {"text": "Arrays are more cache friendly", "weight": 1, "keywords": ["cache"]}
+      ],
+      "hints": ["Compare how each stores its elements in memory.", "Think about the cost of jumping to index 500 versus inserting at the front.", "Arrays: contiguous memory, O(1) access. Linked lists: pointers, O(1) insert at a known node, O(n) access."]
+    },
+    {"id": 19, "code": "T011", "interview_type": "technical", "difficulty": "intermediate", "category": "Data structures", "skill_id": 32, "question_text": "How does a hash map work and how are collisions handled?",
+      "rubrics": [
+        {"text": "A hash function maps a key to a bucket index", "weight": 1, "keywords": ["hash function", "bucket"]},
+        {"text": "Collisions happen when two keys map to the same bucket", "weight": 1, "keywords": ["collision", "same bucket"]},
+        {"text": "Chaining stores colliding entries in a list per bucket while open addressing probes for another slot", "weight": 1, "keywords": ["chaining", "open addressing", "probing"]},
+        {"text": "Resizing keeps average lookup time close to constant", "weight": 1, "keywords": ["resizing", "load factor", "o(1)"]}
+      ],
+      "hints": []
+    },
+    {"id": 20, "code": "T012", "interview_type": "technical", "difficulty": "advanced", "category": "Design", "skill_id": 32, "question_text": "How would you design an LRU cache?",
+      "rubrics": [
+        {"text": "Combine a hash map with a doubly linked list", "weight": 1, "keywords": ["hash map", "doubly linked list"]},
+        {"text": "The hash map gives constant time lookup of nodes", "weight": 1, "keywords": ["o(1)", "lookup"]},
+        {"text": "Move a node to the front on every access and evict from the tail when full", "weight": 1, "keywords": ["evict", "tail", "front"]},
+        {"text": "Both get and put run in constant time", "weight": 1, "keywords": ["get", "put", "constant"]}
+      ],
+      "hints": []
+    },
+    {"id": 21, "code": "T013", "interview_type": "technical", "difficulty": "beginner", "category": "OOP", "skill_id": 33, "question_text": "What are the four pillars of object-oriented programming?",
+      "rubrics": [
+        {"text": "Encapsulation bundles data with methods and hides internal state", "weight": 1, "keywords": ["encapsulation"]},
+        {"text": "Abstraction exposes only essential behaviour", "weight": 1, "keywords": ["abstraction"]},
+        {"text": "Inheritance lets a class reuse and extend another class", "weight": 1, "keywords": ["inheritance"]},
+        {"text": "Polymorphism lets different classes be used through the same interface", "weight": 1, "keywords": ["polymorphism"]}
+      ],
+      "hints": ["There are four named pillars - start by listing what you remember.", "Two involve hiding detail, two involve relationships between classes.", "Encapsulation, abstraction, inheritance, polymorphism - give a one-line meaning for each."]
+    },
+    {"id": 22, "code": "T014", "interview_type": "technical", "difficulty": "intermediate", "category": "APIs", "skill_id": 24, "question_text": "What makes an API RESTful, and which HTTP methods are idempotent?",
+      "rubrics": [
+        {"text": "Resources are identified by URLs and manipulated through standard HTTP methods", "weight": 1, "keywords": ["url", "resource", "http"]},
+        {"text": "REST is stateless so each request carries all needed information", "weight": 1, "keywords": ["stateless"]},
+        {"text": "GET, PUT and DELETE are idempotent while POST is not", "weight": 1, "keywords": ["idempotent", "get", "put", "delete", "post"]},
+        {"text": "Status codes communicate the result of a request", "weight": 1, "keywords": ["status code"]}
+      ],
+      "hints": []
+    },
+    {"id": 23, "code": "T015", "interview_type": "technical", "difficulty": "intermediate", "category": "Frameworks", "skill_id": 18, "question_text": "How does dependency injection work in FastAPI and why is it useful?",
+      "rubrics": [
+        {"text": "Depends declares a dependency that FastAPI resolves for each request", "weight": 1, "keywords": ["depends"]},
+        {"text": "Dependencies can be reused for database sessions and authentication", "weight": 1, "keywords": ["database", "authentication", "auth"]},
+        {"text": "Dependencies can be overridden in tests", "weight": 1, "keywords": ["override", "test"]},
+        {"text": "Dependencies with yield support setup and cleanup", "weight": 1, "keywords": ["yield", "cleanup"]}
+      ],
+      "hints": []
+    },
+    {"id": 24, "code": "T016", "interview_type": "technical", "difficulty": "intermediate", "category": "Version control", "skill_id": 25, "question_text": "What is the difference between git merge and git rebase?",
+      "rubrics": [
+        {"text": "Merge combines branches and keeps history with a merge commit", "weight": 1, "keywords": ["merge commit", "history"]},
+        {"text": "Rebase replays commits on top of another branch for a linear history", "weight": 1, "keywords": ["replay", "linear"]},
+        {"text": "Rebasing rewrites commit history so avoid it on shared branches", "weight": 1, "keywords": ["rewrite", "shared"]},
+        {"text": "Use merge for shared branches and rebase to tidy local work", "weight": 1, "keywords": ["local", "shared"]}
+      ],
+      "hints": []
+    },
+    {"id": 25, "code": "T017", "interview_type": "technical", "difficulty": "beginner", "category": "Operating systems", "skill_id": 34, "question_text": "What is the difference between a process and a thread?",
+      "rubrics": [
+        {"text": "A process has its own memory space while threads share the memory of their process", "weight": 1, "keywords": ["memory space", "share"]},
+        {"text": "Threads are lighter to create and switch between than processes", "weight": 1, "keywords": ["lighter", "context switch"]},
+        {"text": "Processes are isolated so a crash in one does not affect others", "weight": 1, "keywords": ["isolated", "crash"]},
+        {"text": "Threads communicate easily but need synchronisation to avoid race conditions", "weight": 1, "keywords": ["race condition", "synchron"]}
+      ],
+      "hints": []
+    },
+    {"id": 26, "code": "T018", "interview_type": "technical", "difficulty": "advanced", "category": "Operating systems", "skill_id": 34, "question_text": "What is a deadlock and how can it be prevented?",
+      "rubrics": [
+        {"text": "Deadlock is when processes wait on each other forever", "weight": 1, "keywords": ["wait", "forever", "deadlock"]},
+        {"text": "It needs mutual exclusion, hold and wait, no preemption and circular wait", "weight": 1, "keywords": ["mutual exclusion", "hold and wait", "no preemption", "circular wait"]},
+        {"text": "Prevention breaks at least one of the four conditions", "weight": 1, "keywords": ["break", "four"]},
+        {"text": "Lock ordering and timeouts are practical ways to avoid deadlocks", "weight": 1, "keywords": ["lock ordering", "timeout"]}
+      ],
+      "hints": []
+    },
+    {"id": 27, "code": "T019", "interview_type": "technical", "difficulty": "intermediate", "category": "ML basics", "skill_id": 37, "question_text": "What is overfitting and how can you prevent it?",
+      "rubrics": [
+        {"text": "Overfitting means the model memorises training data and generalises poorly", "weight": 1, "keywords": ["memor", "generaliz", "generalis"]},
+        {"text": "A large gap between training and validation accuracy signals overfitting", "weight": 1, "keywords": ["validation", "gap", "training"]},
+        {"text": "Regularisation, dropout and early stopping reduce overfitting", "weight": 1, "keywords": ["regular", "dropout", "early stopping"]},
+        {"text": "More data, simpler models and cross-validation also help", "weight": 1, "keywords": ["cross-validation", "more data"]}
+      ],
+      "hints": []
+    },
+    {"id": 28, "code": "T020", "interview_type": "technical", "difficulty": "beginner", "category": "Database design", "skill_id": 14, "question_text": "What is database normalization and why do we do it?",
+      "rubrics": [
+        {"text": "Normalization organises data to reduce redundancy and duplicate storage", "weight": 2, "keywords": ["redundancy", "duplicate", "duplication"]},
+        {"text": "It prevents update, insert and delete anomalies", "weight": 2, "keywords": ["anomalies", "anomaly"]},
+        {"text": "Normal forms such as 1NF, 2NF and 3NF progressively remove partial and transitive dependencies", "weight": 1, "keywords": ["1nf", "2nf", "3nf", "dependency", "dependencies"]},
+        {"text": "Over-normalising can require many joins so some systems denormalise for read speed", "weight": 1, "keywords": ["denormalise", "denormalize", "joins"]}
+      ],
+      "hints": []
+    },
+    {"id": 29, "code": "T021", "interview_type": "technical", "difficulty": "intermediate", "category": "DevOps", "skill_id": 26, "question_text": "What is the difference between a Docker image and a container?",
+      "rubrics": [
+        {"text": "An image is a read-only template with the app and its dependencies", "weight": 1, "keywords": ["template", "read-only"]},
+        {"text": "A container is a running instance of an image", "weight": 1, "keywords": ["running instance"]},
+        {"text": "Many containers can run from the same image", "weight": 1, "keywords": ["same image", "many"]},
+        {"text": "Containers are isolated from each other and from the host", "weight": 1, "keywords": ["isolated"]}
+      ],
+      "hints": []
+    },
+    {"id": 30, "code": "T022", "interview_type": "technical", "difficulty": "advanced", "category": "System design", "skill_id": 36, "question_text": "Design a URL shortener. What components and trade-offs would you consider?",
+      "rubrics": [
+        {"text": "Generate a short unique key for each URL using a counter with base62 or a hash", "weight": 2, "keywords": ["base62", "hash", "counter", "unique key"]},
+        {"text": "Store the key to URL mapping in a database or key-value store", "weight": 1, "keywords": ["database", "store", "mapping", "key-value"]},
+        {"text": "Use caching such as Redis because reads far outnumber writes", "weight": 1, "keywords": ["cache", "caching", "redis"]},
+        {"text": "Scale with load balancers, database sharding and replication", "weight": 1, "keywords": ["scale", "sharding", "replication", "load balancer"]},
+        {"text": "Handle collisions, expiry and analytics", "weight": 1, "keywords": ["collision", "expiry", "analytics"]}
+      ],
+      "hints": []
+    },
+    {"id": 31, "code": "T098", "interview_type": "technical", "difficulty": "intermediate", "category": "Redis", "skill_id": 13, "question_text": "What is Redis and when would you use it as a cache?",
+      "rubrics": [
+        {"text": "Redis is an in-memory key-value store", "weight": 1, "keywords": ["in-memory", "key-value"]},
+        {"text": "It gives very fast reads which suits caching", "weight": 1, "keywords": ["fast", "cach"]},
+        {"text": "Keys can expire using a TTL", "weight": 1, "keywords": ["ttl", "expir"]}
+      ],
+      "hints": []
+    },
+    {"id": 32, "code": "H001", "interview_type": "hr", "difficulty": "beginner", "category": "Introduction", "skill_id": null, "question_text": "Tell me about yourself.",
+      "rubrics": [
+        {"text": "Brief background covering education and key skills", "weight": 1, "keywords": []},
+        {"text": "Relevant projects or experience", "weight": 1, "keywords": []},
+        {"text": "Why you are interested in this role", "weight": 1, "keywords": []},
+        {"text": "Closes with your goals", "weight": 1, "keywords": []}
+      ],
+      "hints": ["Use a past - present - future structure.", "Keep it to about a minute and focus on what is relevant to this role.", "Education and skills, one or two projects, why this role, and your goal."]
+    },
+    {"id": 33, "code": "H002", "interview_type": "hr", "difficulty": "beginner", "category": "Motivation", "skill_id": null, "question_text": "Why do you want to work for our company?",
+      "rubrics": [
+        {"text": "Shows research about the company and its products", "weight": 1, "keywords": []},
+        {"text": "Connects company values or work to your own interests", "weight": 1, "keywords": []},
+        {"text": "Explains what you can contribute", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    },
+    {"id": 34, "code": "H003", "interview_type": "hr", "difficulty": "beginner", "category": "Self awareness", "skill_id": null, "question_text": "What are your strengths and weaknesses?",
+      "rubrics": [
+        {"text": "Names strengths relevant to the role with evidence", "weight": 1, "keywords": []},
+        {"text": "Names a genuine weakness", "weight": 1, "keywords": []},
+        {"text": "Explains what you are doing to improve it", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    },
+    {"id": 35, "code": "H004", "interview_type": "hr", "difficulty": "intermediate", "category": "Career goals", "skill_id": null, "question_text": "Where do you see yourself in five years?",
+      "rubrics": [
+        {"text": "Realistic goals aligned with the role", "weight": 1, "keywords": []},
+        {"text": "Shows desire to learn and grow", "weight": 1, "keywords": []},
+        {"text": "Shows commitment to the company", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    },
+    {"id": 36, "code": "H005", "interview_type": "hr", "difficulty": "intermediate", "category": "Fit", "skill_id": null, "question_text": "Why should we hire you over other candidates?",
+      "rubrics": [
+        {"text": "Matches skills to the job requirements", "weight": 1, "keywords": []},
+        {"text": "Gives concrete evidence such as projects or results", "weight": 1, "keywords": []},
+        {"text": "Shows attitude and willingness to learn", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    },
+    {"id": 37, "code": "H006", "interview_type": "hr", "difficulty": "intermediate", "category": "Resilience", "skill_id": null, "question_text": "How do you handle pressure and tight deadlines?",
+      "rubrics": [
+        {"text": "Prioritises tasks and plans the work", "weight": 1, "keywords": []},
+        {"text": "Communicates early if a deadline is at risk", "weight": 1, "keywords": []},
+        {"text": "Gives a concrete example", "weight": 1, "keywords": []},
+        {"text": "Keeps quality and stays calm", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    },
+    {"id": 38, "code": "H007", "interview_type": "hr", "difficulty": "advanced", "category": "Fit", "skill_id": null, "question_text": "Another candidate has more experience than you. Why should we still choose you?",
+      "rubrics": [
+        {"text": "Acknowledges the gap honestly without being defensive", "weight": 1, "keywords": []},
+        {"text": "Highlights learning speed and relevant projects", "weight": 1, "keywords": []},
+        {"text": "Shows what you add beyond experience such as energy and fresh skills", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    },
+    {"id": 39, "code": "H008", "interview_type": "hr", "difficulty": "advanced", "category": "Culture", "skill_id": null, "question_text": "Describe your ideal manager and work environment, and how you would handle a mismatch.",
+      "rubrics": [
+        {"text": "Describes preferences without criticising past employers", "weight": 1, "keywords": []},
+        {"text": "Shows flexibility and adaptability", "weight": 1, "keywords": []},
+        {"text": "Explains how you would raise concerns constructively", "weight": 1, "keywords": []}
+      ],
+      "hints": []
+    }
+  ],
+  "coding_problems": [
+    {
+      "id": 1, "code": "C001", "title": "Two Sum", "difficulty": "beginner", "topic": "arrays", "skill_id": 1,
+      "description": "Given a list of integers nums and an integer target, return the indices of the two numbers that add up to target. Exactly one solution exists.",
+      "starter_code": "def two_sum(nums, target):\n    pass\n",
+      "test_cases": [
+        {"input": "[2,7,11,15], 9", "expected": "[0,1]", "hidden": false},
+        {"input": "[3,2,4], 6", "expected": "[1,2]", "hidden": false},
+        {"input": "[3,3], 6", "expected": "[0,1]", "hidden": true}
+      ]
+    },
+    {
+      "id": 2, "code": "C002", "title": "Valid Parentheses", "difficulty": "beginner", "topic": "stack", "skill_id": 1,
+      "description": "Given a string containing only ()[]{} characters, return True if the brackets are closed in the correct order.",
+      "starter_code": "def is_valid(s):\n    pass\n",
+      "test_cases": [
+        {"input": "'()[]{}'", "expected": "True", "hidden": false},
+        {"input": "'(]'", "expected": "False", "hidden": false},
+        {"input": "'([{}])'", "expected": "True", "hidden": true}
+      ]
+    },
+    {
+      "id": 3, "code": "C003", "title": "Merge Intervals", "difficulty": "intermediate", "topic": "sorting", "skill_id": 1,
+      "description": "Given a list of intervals [start, end], merge all overlapping intervals and return the result sorted by start.",
+      "starter_code": "def merge(intervals):\n    pass\n",
+      "test_cases": [
+        {"input": "[[1,3],[2,6],[8,10]]", "expected": "[[1,6],[8,10]]", "hidden": false},
+        {"input": "[[1,4],[4,5]]", "expected": "[[1,5]]", "hidden": false}
+      ]
+    },
+    {
+      "id": 4, "code": "C004", "title": "LRU Cache", "difficulty": "advanced", "topic": "design", "skill_id": 32,
+      "description": "Design a class LRUCache(capacity) with get(key) and put(key, value) that run in O(1) time and evict the least recently used key when full.",
+      "starter_code": "class LRUCache:\n    def __init__(self, capacity):\n        pass\n",
+      "test_cases": [
+        {"input": "capacity=2; put(1,1); put(2,2); get(1); put(3,3); get(2)", "expected": "1, -1", "hidden": false}
+      ]
+    },
+    {
+      "id": 5, "code": "C005", "title": "Palindrome Check", "difficulty": "intermediate", "topic": "strings", "skill_id": 1,
+      "description": "Return True if a string is a palindrome, ignoring case and non-alphanumeric characters.",
+      "starter_code": "def is_palindrome(s):\n    pass\n",
+      "test_cases": [
+        {"input": "'A man, a plan, a canal: Panama'", "expected": "True", "hidden": false}
+      ]
+    }
+  ]
+}
